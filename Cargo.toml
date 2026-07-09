@@ -1,0 +1,18 @@
+# QuánPay — Soroban contract workspace
+# Toolchain verified July 2026: soroban-sdk 26.1.0, stellar-cli 27.0.0 (26.x+ OK).
+[workspace]
+resolver = "2"
+members = ["contracts/quanpay"]
+
+# Release profile tuned for small, correct Wasm.
+# NOTE: overflow-checks = true is REQUIRED by stellar-cli 26+ (`stellar contract build`
+# now errors if overflow checks are disabled). Keep this on.
+[profile.release]
+opt-level = "z"
+overflow-checks = true
+debug = 0
+strip = "symbols"
+debug-assertions = false
+panic = "abort"
+codegen-units = 1
+lto = true

@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(1200px 600px at 100% -10%, #d6f9e2 0%, transparent 55%),
+    radial-gradient(900px 500px at -10% 10%, #e0f2fe 0%, transparent 50%),
+    #f8fafc;
+  min-height: 100vh;
+}
+
+.mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+/* subtle pop when a new payment lands */
+@keyframes cha-ching {
+  0% { transform: scale(1); }
+  30% { transform: scale(1.04); }
+  100% { transform: scale(1); }
+}
+.animate-cha-ching { animation: cha-ching 0.5s ease-out; }

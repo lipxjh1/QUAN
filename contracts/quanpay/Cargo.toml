@@ -1,0 +1,17 @@
+[package]
+name = "quanpay-contract"
+version = "0.1.0"
+edition = "2021"
+publish = false
+license = "MIT"
+description = "QuánPay — QR stablecoin payments + immutable on-chain receipts for micro-merchants (Stellar/Soroban)"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+name = "quanpay_contract"
+
+[dependencies]
+soroban-sdk = "26.1.0"
+
+[dev-dependencies]
+soroban-sdk = { version = "26.1.0", features = ["testutils"] }
